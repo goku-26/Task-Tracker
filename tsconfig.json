@@ -1,0 +1,22 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": ["./*"]
+    },
+  //   "types": [
+  //     "react",
+  //     "react-native",
+  //     "@react-native-async-storage/async-storage",
+  //     "../firebase.d.ts"
+  //   ]
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts",
+    "firebase.d.ts"
+  ]
+}
